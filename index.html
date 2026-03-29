@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HDC Agency - a sua agencia web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="js/progressBar.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/parallax.js/1.4.2/parallax.min.js"></script>
+  <script src="https://kit.fontawesome.com/c7a676482b.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container nav-container">
+
+        <a class="navbar-brand" href="#">
+          <img src="img/hdcagency_logo.svg" id="logo" alt="HDC Agency" />
+          HDC Agency
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Abrir navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+          <ul class="navbar-nav">
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#" id="home-menu">Início</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="about-menu">A Agência</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="servicos-menu">Serviços</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="team-menu">Equipa</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="portfolio-menu">Projetos</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#" id="contact-menu">Contacto</a>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div>
+      <div id="mainSlider" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="0" class="active" aria-current="true"
+            aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/banner1.png" class="d-block w-100" alt="Projetos de e-commerce">
+            <div class="carousel-caption d-none d-md-block">
+              <h2>Quer criar um e-commerce de sucesso?</h2>
+              <p>Conte connosco — já desenvolvemos dezenas de projetos que geram resultados reais.</p>
+              <a href="#" class="main-btn">Ver portfólio</a>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/banner2.png" class="d-block w-100" alt="Engenharia de software">
+            <div class="carousel-caption d-none d-md-block">
+              <h2>Tem uma ideia e quer torná-la realidade?</h2>
+              <p>A nossa equipa de engenharia está pronta para transformar o seu projeto em solução digital.</p>
+              <a href="#" class="main-btn">Fale connosco</a>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/banner3.png" class="d-block w-100" alt="Manutenção de software">
+            <div class="carousel-caption d-none d-md-block">
+              <h2>Precisa de manutenção ou melhoria no seu software?</h2>
+              <p>Oferecemos suporte especializado para garantir desempenho, segurança e evolução contínua.</p>
+              <a href="#" class="main-btn">Entrar em contacto</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainSlider" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainSlider" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <div id="about-area">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <h3 class="main-title">Sobre HDC Agency</h3>
+            </div>
+            <div class="col-md-6">
+              <img class="img-fluid" src="img/agencia.jpg" alt="Agency HDC">
+            </div>
+
+            <div class="col-md-6">
+              <h3 class="about-title">Uma agência que pensa no futuro</h3>
+
+              <p>Somos uma agência focada em inovação e resultados, sempre acompanhando as tendências do mercado digital
+                para oferecer as melhores soluções aos nossos clientes.</p>
+
+              <p>Trabalhamos com estratégias modernas e personalizadas, ajudando empresas a crescerem de forma
+                sustentável e a se destacarem em um ambiente cada vez mais competitivo.</p>
+
+              <p>Nosso compromisso é transformar ideias em projetos de sucesso, utilizando tecnologia, criatividade e
+                análise de dados.</p>
+
+              <ul class="about-list">
+                <li><i class="fas fa-check"></i> Estratégias baseadas em dados</li>
+                <li><i class="fas fa-check"></i> Uso de inteligência artificial</li>
+                <li><i class="fas fa-check"></i> Marketing digital eficiente</li>
+                <li><i class="fas fa-check"></i> Desenvolvimento de soluções modernas</li>
+                <li><i class="fas fa-check"></i> Foco em resultados reais</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="services-area">
+        <div class="container">
+          <div class="row">
+
+            <div class="col-12">
+              <h3 class="main-title">Nossas especialidades</h3>
+            </div>
+
+            <div class="col-md-4 service-box">
+              <div class="card">
+                <div class="card-body">
+                  <i class="fas fa-mobile-alt"></i>
+                  <h5 class="card-title">Aplicativos Mobile</h5>
+                  <p class="card-text">
+                    Desenvolvemos aplicativos modernos, rápidos e intuitivos para Android e iOS, focados na melhor
+                    experiência do usuário.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 service-box">
+              <div class="card">
+                <div class="card-body">
+                  <i class="fas fa-shopping-cart"></i>
+                  <h5 class="card-title">E-commerce</h5>
+                  <p class="card-text">
+                    Criamos lojas virtuais completas, seguras e otimizadas para aumentar suas vendas e melhorar a
+                    experiência do cliente.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 service-box">
+              <div class="card">
+                <div class="card-body">
+                  <i class="fas fa-paint-brush"></i>
+                  <h5 class="card-title">Design UI/UX</h5>
+                  <p class="card-text">
+                    Projetamos interfaces modernas e intuitivas, garantindo usabilidade e uma experiência visual
+                    atrativa para seus usuários.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 service-box">
+              <div class="card">
+                <div class="card-body">
+                  <i class="fas fa-google"></i>
+                  <h5 class="card-title">Marketing Digital</h5>
+                  <p class="card-text">
+                    Aumentamos sua presença online com estratégias de SEO, anúncios e gestão de redes sociais para
+                    atrair mais clientes.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 service-box">
+              <div class="card">
+                <div class="card-body">
+                  <i class="fas fa-hands-helping"></i>
+                  <h5 class="card-title">Suporte & Consultoria</h5>
+                  <p class="card-text">
+                    Oferecemos suporte técnico e consultoria especializada para ajudar seu negócio a crescer com
+                    tecnologia.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 service-box">
+              <div class="card">
+                <div class="card-body">
+                  <i class="fas fa-server"></i>
+                  <h5 class="card-title">Infraestrutura & Hosting</h5>
+                  <p class="card-text">
+                    Garantimos servidores rápidos, seguros e estáveis para manter seu sistema sempre online e com alto
+                    desempenho.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div id="data-area">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-3 circle-box">
+              <div id="circleA"></div>
+              <p>Projetos Concluídos</p>
+            </div>
+
+            <div class="col-md-3 circle-box">
+              <div id="circleB"></div>
+              <p>Clientes Satisfeitos</p>
+            </div>
+
+            <div class="col-md-3 circle-box">
+              <div id="circleC"></div>
+              <p>Colaboradores</p>
+            </div>
+
+            <div class="col-md-3 circle-box">
+              <div id="circleD"></div>
+              <p>Cafezinhos</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+        <div id="team-area">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <h3 class="main-title">Nossa Equipa</h3>
+              </div>
+
+              <div class="col-md-3 team-box">
+                <div class="card">
+                  <img src="img/profile1.jpg" class="card-img-top" alt="Team Member 1">
+                  <div class="card-body">
+                    <h5 class="card-title">Carlos Silva</h5>
+                    <p class="card-text">Software Engineer</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-3 team-box">
+                <div class="card">
+                  <img src="img/profile2.jpg" class="card-img-top" alt="Team Member 2">
+                  <div class="card-body">
+                    <h5 class="card-title">Ana Costa</h5>
+                    <p class="card-text">UI/UX Designer</p> 
+                    </div>
+                </div>
+              </div>
+
+              <div class="col-md-3 team-box">
+                <div class="card">
+                  <img src="img/profile3.jpg" class="card-img-top" alt="Team Member 3">
+                  <div class="card-body">
+                    <h5 class="card-title">Pedro Santos</h5>
+                    <p class="card-text">Project Manager</p>
+                  </div>
+                </div>
+              </div>  
+
+              <div class="col-md-3 team-box">
+                <div class="card">
+                  <img src="img/profile4.jpg" class="card-img-top" alt="Team Member 4">
+                  <div class="card-body">
+                    <h5 class="card-title">Maria Oliveira</h5>
+                    <p class="card-text">Front-End Developer</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="apply-area">
+          <div class="container-fluid">
+            <div class="row">
+              <div class="col-md-6 apply-box" id="company-img">
+                
+              </div>
+              <div class="col-md-6 apply-box" id="pattern-img">
+              <h4>Gostas dos desafios da tecnologia?</h4>
+              <p>Estamos sempre à procura de novos talentos para se juntarem à nossa equipa. Se tens paixão por tecnologia e queres fazer parte de uma agência inovadora, envia-nos o teu currículo e portfólio.</p>
+              <p>Clique no botao de baixo e confera as posicoes em abertas.</p>
+              <p>Aqui voce tera chence de trabalhar com as melhores tecnologias do mercado</p>
+              <a href="#" class="main-btn"id="apply-btn">Saiba mais</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="portfolio-area">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <h3 class="main-title">Projetos Recentes</h3>
+              </div>
+
+              <div class="col-md-12" id="filter-btn-box">
+                <button class="filter-btn active main-btn"  data-filter="all">Todos</button>
+                <button class="filter-btn main-btn" data-filter="dev">Deselvolvimento</button>
+                <button class="filter-btn main-btn" data-filter="dsg">Design</button>
+                <button class="filter-btn main-btn" data-filter="seo">SEO</button>
+              </div>
+
+              <div class="col-md-4 project-box dev">
+                <img src="img/proj1.jpg" class="img-fluid" alt="Projeto Mobile 1">
+                <h5 class="portfolio-text">App de Fitness</h5>
+              </div>
+
+              <div class="col-md-4 project-box dsg">
+                <img src="img/proj2.jpg" class="img-fluid" alt="Projeto Mobile 2">
+                <h5 class="portfolio-text">App de E-commerce</h5>
+              </div>
+
+              <div class="col-md-4 project-box seo">
+                <img src="img/proj3.jpg" class="img-fluid" alt="Projeto Design 1">
+                <h5 class="portfolio-text">Redesign de Site</h5>
+              </div>
+
+              <div class="col-md-4 project-box dsg">
+                <img src="img/proj4.jpg" class="img-fluid" alt="Projeto Design 2">
+                <h5 class="portfolio-text">UI/UX para App</h5>
+            </div>
+
+              <div class="col-md-4 project-box seo">
+                <img src="img/proj5.jpg" class="img-fluid" alt="Projeto E-commerce 1">
+                <h5 class="portfolio-text">Loja Virtual de Moda</h5>
+              </div>
+
+              <div class="col-md-4 project-box dev">
+                <img src="img/proj6.jpg" class="img-fluid" alt="Projeto E-commerce 2">
+                <h5 class="portfolio-text">Marketplace de Artesanato</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
